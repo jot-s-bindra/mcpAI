@@ -4,7 +4,7 @@
  */
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "mcp-google-oauth",
+  "name": "mcp-google-auth2",
   "main": "src/index.ts",
   "compatibility_date": "2025-03-10",
   "compatibility_flags": ["nodejs_compat"],
@@ -25,7 +25,11 @@
   "kv_namespaces": [
     {
       "binding": "OAUTH_KV",
-      "id": "f77baffe597f4b9389ba6dcd20653861"
+      "id": "e1e1504ee745426e819e833588d64fba"
+    },
+    {
+      "binding": "BUDGET_KV",
+      "id": "bfd9f3c86a3c49e2a40b9299315c5f87"
     }
   ],
   "observability": {
